@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Booking History - CariKos</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-container": "#00b9e2",
+                    "on-secondary-fixed-variant": "#5b4300",
+                    "on-tertiary-fixed-variant": "#004e60",
+                    "tertiary-fixed": "#b7eaff",
+                    "inverse-surface": "#2f3131",
+                    "surface": "#f9f9f9",
+                    "on-background": "#1a1c1c",
+                    "secondary-fixed-dim": "#fabd00",
+                    "surface-container-low": "#f3f3f3",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed": "#331200",
+                    "background": "#f9f9f9",
+                    "surface-container-lowest": "#ffffff",
+                    "deep-charcoal": "#1A1A1A",
+                    "on-primary": "#ffffff",
+                    "surface-container-high": "#e8e8e8",
+                    "on-secondary-fixed": "#261a00",
+                    "on-primary-fixed-variant": "#763300",
+                    "inverse-primary": "#ffb68d",
+                    "error-container": "#ffdad6",
+                    "outline": "#897266",
+                    "on-tertiary-fixed": "#001f28",
+                    "on-tertiary-container": "#004556",
+                    "on-tertiary": "#ffffff",
+                    "secondary-fixed": "#ffdf9e",
+                    "on-surface": "#1a1c1c",
+                    "on-primary-container": "#6a2d00",
+                    "surface-variant": "#e2e2e2",
+                    "outline-variant": "#ddc1b3",
+                    "success-green": "#2D6A4F",
+                    "on-error": "#ffffff",
+                    "inverse-on-surface": "#f1f1f1",
+                    "primary-fixed-dim": "#ffb68d",
+                    "surface-container-highest": "#e2e2e2",
+                    "primary": "#9b4500",
+                    "primary-fixed": "#ffdbc9",
+                    "tertiary-fixed-dim": "#4cd6ff",
+                    "primary-container": "#ff8c42",
+                    "surface-dim": "#dadada",
+                    "on-secondary-container": "#6c5000",
+                    "error": "#ba1a1a",
+                    "error-red": "#D00000",
+                    "on-error-container": "#93000a",
+                    "on-surface-variant": "#564338",
+                    "tertiary": "#00677f",
+                    "surface-container": "#eeeeee",
+                    "secondary-container": "#fdc003",
+                    "surface-bright": "#f9f9f9",
+                    "surface-tint": "#9b4500",
+                    "surface-white": "#FFFFFF",
+                    "secondary": "#785900"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "48px",
+                    "md": "24px",
+                    "gutter": "16px",
+                    "base": "4px",
+                    "margin-desktop": "40px",
+                    "xs": "8px",
+                    "sm": "16px",
+                    "lg": "32px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Inter"],
+                    "title-lg": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "label-lg": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "label-sm": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background min-h-screen text-on-background pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-40 bg-surface dark:bg-background shadow-sm">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 w-full max-w-7xl mx-auto">
+<!-- Leading Element -->
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-variant cursor-pointer active:scale-95 duration-200 transition-transform">
+<img alt="User Avatar" class="w-full h-full object-cover" data-alt="A close-up, high-quality portrait photo of a young professional woman smiling warmly, serving as an avatar placeholder. The lighting is soft and natural, emphasizing a welcoming, trustworthy vibe consistent with a modern, premium housing platform. The color palette is bright and inviting, matching the light-mode UI aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsM1OjYoOhXbt0NN49nLSic1BYt58y2Uv4XmSjsXQ7C-S1m1ke6frO0hMho0xv2BF9TAEGIpOpp1bFzAu_z6O1W99Tfk0scSMw-wqd8feUiVfAsREa7fn-qsVpwaa-o0PmjMhml-0tNHKHVVNfyhf1POZMSXgSt95OIwml2pv0ffcaWmuXcKszoLE0ReYDGRzY0lIeScI0JC_YlRr5nDSNvMOoBDggLj8y-SBJulLkAcpmHZ9MmvNDkP2NeWjZxGQ7fWzDA_ltkEc"/>
+</div>
+</div>
+<!-- Headline/Brand -->
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-container">
+                CariKos
+            </div>
+<!-- Desktop Navigation (Hidden on Mobile) -->
+<nav class="hidden md:flex items-center gap-md">
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors" href="#">Search</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors" href="#">Favorites</a>
+<a class="text-primary dark:text-primary-fixed-dim font-label-lg text-label-lg border-b-2 border-primary pb-1" href="#">History</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-colors" href="#">Profile</a>
+</nav>
+<!-- Trailing Element -->
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-primary dark:text-primary-fixed-dim hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">notifications</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="w-full max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop pt-md pb-xl">
+<!-- Page Header -->
+<div class="mb-md">
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-xs">My Bookings</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Track your upcoming, past, and cancelled property bookings.</p>
+</div>
+<!-- Tabs -->
+<div class="flex border-b border-surface-variant mb-md overflow-x-auto no-scrollbar">
+<button class="px-sm py-3 font-label-lg text-label-lg text-primary border-b-2 border-primary whitespace-nowrap">
+                Active
+            </button>
+<button class="px-sm py-3 font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors border-b-2 border-transparent whitespace-nowrap">
+                History
+            </button>
+<button class="px-sm py-3 font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors border-b-2 border-transparent whitespace-nowrap">
+                Cancelled
+            </button>
+</div>
+<!-- List/Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Card 1: Menunggu (Waiting) -->
+<article class="bg-surface-white rounded-[24px] p-sm flex gap-sm shadow-[0_4px_20px_0_rgba(0,0,0,0.06)] hover:shadow-[0_8px_30px_0_rgba(0,0,0,0.1)] transition-all duration-300 group cursor-pointer border border-surface-container-low">
+<!-- Thumbnail -->
+<div class="w-24 h-24 md:w-32 md:h-32 flex-shrink-0 rounded-xl overflow-hidden relative">
+<img alt="Kost Eksklusif Senopati" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A beautifully lit, modern apartment interior showing a pristine bedroom setup. The scene features minimalist decor, soft warm light-mode lighting, and crisp white bed linens, conveying a sense of premium comfort and cleanliness suitable for a high-end housing marketplace." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA96UITQQfGCU0EHHSet24iXlLZc-rJWYsURVFiZpuh25POS7fkJQYcyTRGpzg8Fyp1776jDk30cGEhUiCiMEHcUTbz3aXZiVa0AzEiLco3JqkWH-QErmj3NMzVfaf1vRGduKZS5bHFTgR5YjIL8LGCya3e29lpoYuj2vjZbcm4QQm7sYc8yh7F9QGwLdXcRpO56c4k6X5lHICGPQfYiiyw8Ry3iXrUCfP8zD_28GZUf3zcvFnuC3mIsJ-Xm0wVddxl5XSwqwkNG00"/>
+</div>
+<!-- Content -->
+<div class="flex flex-col justify-between flex-grow">
+<div>
+<div class="flex justify-between items-start mb-1">
+<h2 class="font-title-lg text-title-lg text-on-surface line-clamp-1">Kost Eksklusif Senopati</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-2">Oct 12, 2023 - Nov 12, 2023</p>
+</div>
+<div class="flex items-center justify-between mt-auto">
+<!-- Status Badge: Menunggu (Yellow) -->
+<span class="inline-flex items-center px-2 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary mr-1.5"></span>
+                            Menunggu
+                        </span>
+<!-- Price -->
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Total</span>
+<span class="font-title-lg text-title-lg text-primary">Rp 4.500.000</span>
+</div>
+</div>
+</div>
+</article>
+<!-- Card 2: Disetujui (Approved/Active) -->
+<article class="bg-surface-white rounded-[24px] p-sm flex gap-sm shadow-[0_4px_20px_0_rgba(0,0,0,0.06)] hover:shadow-[0_8px_30px_0_rgba(0,0,0,0.1)] transition-all duration-300 group cursor-pointer border border-surface-container-low">
+<div class="w-24 h-24 md:w-32 md:h-32 flex-shrink-0 rounded-xl overflow-hidden relative">
+<img alt="Urban Studio Apartment" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A bright, airy living room in a modern urban apartment. Natural sunlight floods through large windows, illuminating stylish minimalist furniture and hardwood floors. The overall aesthetic is clean, inviting, and highly professional, reflecting a premium lifestyle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbtWIzjSA0WUNkgwh1fniVDVNWc9yCvaPTTa59GpUGZC9T71SuIA7XZKVbr4uRPDrBkU0zO-wMA8U0whqSNpg1mzKhdOFld7yZXuh3ZihNJF0N1nQHQ1UH2X6k_3qfZ3QJ1Lcm-HGqrjjA2bxDmhnzt7JM8XU4DaewmH9hOgUd8iczda2TyjAwp0p_XY3pQnOvd5cMxaRWl-pwszGH7lpSECiV_ureS0Z46GfleX2Fk3A462xE6Xne4d3BN-_-fmOp6nzg7hMap6k"/>
+</div>
+<div class="flex flex-col justify-between flex-grow">
+<div>
+<div class="flex justify-between items-start mb-1">
+<h2 class="font-title-lg text-title-lg text-on-surface line-clamp-1">Urban Studio Kemang</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-2">Nov 01, 2023 - May 01, 2024</p>
+</div>
+<div class="flex items-center justify-between mt-auto">
+<!-- Status Badge: Disetujui (Green) -->
+<span class="inline-flex items-center px-2 py-1 rounded-full bg-[#E6F4EA] text-success-green font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-success-green mr-1.5"></span>
+                            Disetujui
+                        </span>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Total</span>
+<span class="font-title-lg text-title-lg text-primary">Rp 25.000.000</span>
+</div>
+</div>
+</div>
+</article>
+<!-- Card 3: Selesai (Completed) -->
+<article class="bg-surface-white rounded-[24px] p-sm flex gap-sm shadow-[0_4px_20px_0_rgba(0,0,0,0.06)] hover:shadow-[0_8px_30px_0_rgba(0,0,0,0.1)] transition-all duration-300 group cursor-pointer border border-surface-container-low opacity-80">
+<div class="w-24 h-24 md:w-32 md:h-32 flex-shrink-0 rounded-xl overflow-hidden relative grayscale-[20%]">
+<img alt="Cozy Room Tebet" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A cozy, well-furnished small bedroom with warm wooden accents and contemporary decor. Soft, diffused lighting creates a comfortable, welcoming atmosphere. The visual tone is grounded and serene, capturing the essence of an ideal urban living space." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJr4w93wcfRkz2iaurBr47VRmMJkqHUvQhPdVsWi7dXISVmJpjQWHmE4i5x5f7Env-FTxZuBeQN2RZGVhho1bjM527GuEfbnFqxjNdmOrsCabK9cdpg6_UDJjLD29q70MrQwo0j4t4SRzAz_fOH_NeFwcKTPqpg781zoPGmkHO-lhVxToLOeBIhA38DQz82EoMNB3Qi_-WgZZGK1wY-9GeYMQ2W-zZgIfa168CwbtQkEBXFhM6tUw1CYwhYTgKfeX9jadRk1nQKQc"/>
+</div>
+<div class="flex flex-col justify-between flex-grow">
+<div>
+<div class="flex justify-between items-start mb-1">
+<h2 class="font-title-lg text-title-lg text-on-surface line-clamp-1">Cozy Room Tebet</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-2">Jan 10, 2023 - Jul 10, 2023</p>
+</div>
+<div class="flex items-center justify-between mt-auto">
+<!-- Status Badge: Selesai (Blue) -->
+<span class="inline-flex items-center px-2 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary mr-1.5"></span>
+                            Selesai
+                        </span>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Total</span>
+<span class="font-title-lg text-title-lg text-on-surface-variant">Rp 12.000.000</span>
+</div>
+</div>
+</div>
+</article>
+<!-- Card 4: Cancelled -->
+<article class="bg-surface-white rounded-[24px] p-sm flex gap-sm shadow-[0_4px_20px_0_rgba(0,0,0,0.06)] hover:shadow-[0_8px_30px_0_rgba(0,0,0,0.1)] transition-all duration-300 group cursor-pointer border border-surface-container-low opacity-70">
+<div class="w-24 h-24 md:w-32 md:h-32 flex-shrink-0 rounded-xl overflow-hidden relative grayscale">
+<img alt="Minimalist Unit SCBD" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An abstract, modern architectural interior shot showing sleek, minimalist lines and neutral tones. The lighting is crisp and even. The image serves as a subtle background element representing a premium housing unit that was viewed but not ultimately selected." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDO38WjY3HajTWkyJub2oRT8_1zIqLjv2UYxReX0lvwAdqCpttD7hlSqnFsj7VFfKRwq2X957YejTD8m1KEqONub1mLmw3EdOF7bpDLTjA9hC7o3N6pJFAYNd-imWYoSHmwlrY_vXLADs20S495vHk3GZqAoUZtnm15WEvAD71W6lA7Amdnu2oIDxyoOVMOqQGK7DI6VU4o8sOoOoZWD52j0zTwixfeKAW9OVNQruKk8U4lZDoI7RzFot8mXoYXHplQEnx3q5iUGNk"/>
+</div>
+<div class="flex flex-col justify-between flex-grow">
+<div>
+<div class="flex justify-between items-start mb-1">
+<h2 class="font-title-lg text-title-lg text-on-surface line-clamp-1 line-through text-on-surface-variant">Minimalist Unit SCBD</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-2">Sep 05, 2023 - Sep 12, 2023</p>
+</div>
+<div class="flex items-center justify-between mt-auto">
+<!-- Status Badge: Cancelled (Red) -->
+<span class="inline-flex items-center px-2 py-1 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-error-red mr-1.5"></span>
+                            Dibatalkan
+                        </span>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant block">Total</span>
+<span class="font-title-lg text-title-lg text-on-surface-variant">Rp 7.500.000</span>
+</div>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 rounded-t-[24px] bg-surface-white dark:bg-deep-charcoal shadow-lg shadow-[0_-4px_20px_0_rgba(0,0,0,0.06)] dark:shadow-none">
+<div class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2">
+<!-- Home -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:opacity-80 transition-opacity active:scale-90 duration-200">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</button>
+<!-- Search -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:opacity-80 transition-opacity active:scale-90 duration-200">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">search</span>
+<span class="font-label-sm text-label-sm">Search</span>
+</button>
+<!-- Favorites -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:opacity-80 transition-opacity active:scale-90 duration-200">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">favorite</span>
+<span class="font-label-sm text-label-sm">Favorites</span>
+</button>
+<!-- History (Active) -->
+<button class="flex flex-col items-center justify-center text-primary dark:text-primary-container after:content-[''] after:w-1 after:h-1 after:bg-primary after:rounded-full after:mt-1 hover:opacity-80 transition-opacity active:scale-90 duration-200">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">history</span>
+<span class="font-label-sm text-label-sm">History</span>
+</button>
+<!-- Profile -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:opacity-80 transition-opacity active:scale-90 duration-200">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">person</span>
+<span class="font-label-sm text-label-sm">Profile</span>
+</button>
+</div>
+</nav>
+</body></html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CariKos Splash Screen</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-container": "#00b9e2",
+                      "on-secondary-fixed-variant": "#5b4300",
+                      "on-tertiary-fixed-variant": "#004e60",
+                      "tertiary-fixed": "#b7eaff",
+                      "inverse-surface": "#2f3131",
+                      "surface": "#f9f9f9",
+                      "on-background": "#1a1c1c",
+                      "secondary-fixed-dim": "#fabd00",
+                      "surface-container-low": "#f3f3f3",
+                      "on-secondary": "#ffffff",
+                      "on-primary-fixed": "#331200",
+                      "background": "#f9f9f9",
+                      "surface-container-lowest": "#ffffff",
+                      "deep-charcoal": "#1A1A1A",
+                      "on-primary": "#ffffff",
+                      "surface-container-high": "#e8e8e8",
+                      "on-secondary-fixed": "#261a00",
+                      "on-primary-fixed-variant": "#763300",
+                      "inverse-primary": "#ffb68d",
+                      "error-container": "#ffdad6",
+                      "outline": "#897266",
+                      "on-tertiary-fixed": "#001f28",
+                      "on-tertiary-container": "#004556",
+                      "on-tertiary": "#ffffff",
+                      "secondary-fixed": "#ffdf9e",
+                      "on-surface": "#1a1c1c",
+                      "on-primary-container": "#6a2d00",
+                      "surface-variant": "#e2e2e2",
+                      "outline-variant": "#ddc1b3",
+                      "success-green": "#2D6A4F",
+                      "on-error": "#ffffff",
+                      "inverse-on-surface": "#f1f1f1",
+                      "primary-fixed-dim": "#ffb68d",
+                      "surface-container-highest": "#e2e2e2",
+                      "primary": "#9b4500",
+                      "primary-fixed": "#ffdbc9",
+                      "tertiary-fixed-dim": "#4cd6ff",
+                      "primary-container": "#ff8c42",
+                      "surface-dim": "#dadada",
+                      "on-secondary-container": "#6c5000",
+                      "error": "#ba1a1a",
+                      "error-red": "#D00000",
+                      "on-error-container": "#93000a",
+                      "on-surface-variant": "#564338",
+                      "tertiary": "#00677f",
+                      "surface-container": "#eeeeee",
+                      "secondary-container": "#fdc003",
+                      "surface-bright": "#f9f9f9",
+                      "surface-tint": "#9b4500",
+                      "surface-white": "#FFFFFF",
+                      "secondary": "#785900"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xl": "48px",
+                      "md": "24px",
+                      "gutter": "16px",
+                      "base": "4px",
+                      "margin-desktop": "40px",
+                      "xs": "8px",
+                      "sm": "16px",
+                      "lg": "32px",
+                      "margin-mobile": "20px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": [
+                              "Inter"
+                      ],
+                      "title-lg": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ],
+                      "label-lg": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "title-lg": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-lg": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.1px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "40px",
+                              {
+                                      "lineHeight": "48px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "500"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .loading-dot {
+            animation: bounce 1.4s infinite ease-in-out both;
+        }
+        .loading-dot:nth-child(1) { animation-delay: -0.32s; }
+        .loading-dot:nth-child(2) { animation-delay: -0.16s; }
+        @keyframes bounce {
+            0%, 80%, 100% { transform: scale(0); opacity: 0.3; }
+            40% { transform: scale(1); opacity: 1; }
+        }
+        .fade-in {
+            animation: fadeIn 1.5s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-[#FF8C42] to-[#FFC107] h-screen w-full flex flex-col justify-between items-center overflow-hidden">
+<!-- Top Spacer for visual balance -->
+<div class="flex-1"></div>
+<!-- Center Content -->
+<main class="flex flex-col items-center justify-center fade-in z-10 w-full px-margin-mobile md:px-margin-desktop">
+<!-- Logo Container -->
+<div class="relative w-32 h-32 md:w-xl md:h-xl mb-md bg-surface-white rounded-full p-2 shadow-lg flex items-center justify-center overflow-hidden">
+<img alt="CariKos Logo" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApXB9iEa-w4230g_rSX7LnpHgAbCZYwrG1qWElfz1F8gLuGATFbGjm68Js6A9yb0ytMMfQx85vH7yb1EzZL-vmTxqk-zqZGcBPKW22zYHUij37bEoHJ1dp68VIlqPeM9BCiXyXx6cmHzQ_koLCvteln1zX9PO-gR-tkwK00QLFXQ5YxnF8muKy87cxL9kLlYWTR0g_BXbyEvmXxMPt4f9Aq12_doNdzDhqVU7X1B6cgfk2JiNIVM3LDj1NPxHArhjS_cQ5Jvsq5vI"/>
+</div>
+<!-- App Title -->
+<h1 class="font-display-lg text-display-lg text-on-primary mb-lg text-center tracking-tight">CariKos</h1>
+<!-- Illustration -->
+<div class="relative w-full max-w-sm aspect-[0.67] md:max-w-md rounded-xl overflow-hidden shadow-xl">
+<img alt="Premium modern house illustration" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAY8sBUktoS4emNNBEF8YfO72_uiy12yhCMijdx_TBbbKIb8FE7h8TsDDbO5qX_4bUra7sAGWUXemwXgwWR0wwFuzU8BSoNhvHIm6b75ZJnBfjqsCJuE_Pqz5hnhoOZ9ItRp7wrxJJ-4Gs0FWyx2AS98eJ_6Is1sRvNDw9J-x8Cl8Q6l0p5pX80aE2ZtVtlWkudJpXrQ5Z1DLeZdYPo-ErVd1VGBaq4OEkj_N4H-hqIH7TEA6LjXGjATlUmkhrWs8sAg-hYV8bKB8Y"/>
+<!-- Subtle overlay for blending -->
+<div class="absolute inset-0 bg-gradient-to-t from-[#FF8C42]/20 to-transparent"></div>
+</div>
+</main>
+<!-- Bottom Section: Loading Indicator -->
+<footer class="flex-1 flex flex-col justify-end pb-xl items-center w-full z-10">
+<div class="flex space-x-2">
+<div class="w-3 h-3 bg-surface-white rounded-full loading-dot"></div>
+<div class="w-3 h-3 bg-surface-white rounded-full loading-dot"></div>
+<div class="w-3 h-3 bg-surface-white rounded-full loading-dot"></div>
+</div>
+</footer>
+<!-- Background Atmospheric elements (Optional, subtle) -->
+<div class="absolute top-0 left-0 w-full h-full pointer-events-none overflow-hidden z-0">
+<div class="absolute -top-20 -left-20 w-64 h-64 bg-surface-white/10 rounded-full blur-3xl"></div>
+<div class="absolute bottom-10 -right-20 w-80 h-80 bg-surface-white/10 rounded-full blur-3xl"></div>
+</div>
+</body></html>

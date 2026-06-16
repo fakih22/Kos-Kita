@@ -1,0 +1,33 @@
+# CariKos Project Requirements
+
+## Overview
+CariKos is a premium Flutter mobile application for searching, comparing, and booking boarding houses (kost) or rental homes.
+
+## Target Audience
+- Young generation
+- Students
+- Workers
+- Families
+
+## Visual Identity
+- Theme: Modern, Premium, Minimalist, Elegant, User-friendly.
+- Palette: Orange (#FF8C42), Yellow (#FFC107), White (#FFFFFF), Light Gray (#F5F5F5).
+- Style: Rounded Corners, Soft Shadows, Card Style, Material Design 3.
+- References: Airbnb, Traveloka, Mamikos.
+
+## Key Screens to Build:
+1. Splash Screen (Logo, Illustration, Gradient)
+2. Onboarding (3 pages, interactive)
+3. Login & Register (Card modern, rounded inputs)
+4. Home Page (Airbnb style, search bar, categories, recommendations)
+5. Search & Filter (Traveloka style)
+6. Kost Details (Hero image, facilities, maps, sticky booking button)
+7. Booking & Payment (Step-by-step, Midtrans-style payment)
+8. Profile, History, Chat, and Favorites.
+
+## Interactions
+- Skeleton loading
+- Shimmer effects
+- Smooth animations
+- Bottom sheet filters
+- Floating search bar

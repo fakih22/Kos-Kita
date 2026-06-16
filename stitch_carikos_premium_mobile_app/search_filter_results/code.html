@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CariKos - Search Results</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-container": "#00b9e2",
+                        "on-secondary-fixed-variant": "#5b4300",
+                        "on-tertiary-fixed-variant": "#004e60",
+                        "tertiary-fixed": "#b7eaff",
+                        "inverse-surface": "#2f3131",
+                        "surface": "#f9f9f9",
+                        "on-background": "#1a1c1c",
+                        "secondary-fixed-dim": "#fabd00",
+                        "surface-container-low": "#f3f3f3",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed": "#331200",
+                        "background": "#f9f9f9",
+                        "surface-container-lowest": "#ffffff",
+                        "deep-charcoal": "#1A1A1A",
+                        "on-primary": "#ffffff",
+                        "surface-container-high": "#e8e8e8",
+                        "on-secondary-fixed": "#261a00",
+                        "on-primary-fixed-variant": "#763300",
+                        "inverse-primary": "#ffb68d",
+                        "error-container": "#ffdad6",
+                        "outline": "#897266",
+                        "on-tertiary-fixed": "#001f28",
+                        "on-tertiary-container": "#004556",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#ffdf9e",
+                        "on-surface": "#1a1c1c",
+                        "on-primary-container": "#6a2d00",
+                        "surface-variant": "#e2e2e2",
+                        "outline-variant": "#ddc1b3",
+                        "success-green": "#2D6A4F",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#f1f1f1",
+                        "primary-fixed-dim": "#ffb68d",
+                        "surface-container-highest": "#e2e2e2",
+                        "primary": "#9b4500",
+                        "primary-fixed": "#ffdbc9",
+                        "tertiary-fixed-dim": "#4cd6ff",
+                        "primary-container": "#ff8c42",
+                        "surface-dim": "#dadada",
+                        "on-secondary-container": "#6c5000",
+                        "error": "#ba1a1a",
+                        "error-red": "#D00000",
+                        "on-error-container": "#93000a",
+                        "on-surface-variant": "#564338",
+                        "tertiary": "#00677f",
+                        "surface-container": "#eeeeee",
+                        "secondary-container": "#fdc003",
+                        "surface-bright": "#f9f9f9",
+                        "surface-tint": "#9b4500",
+                        "surface-white": "#FFFFFF",
+                        "secondary": "#785900"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "48px",
+                        "md": "24px",
+                        "gutter": "16px",
+                        "base": "4px",
+                        "margin-desktop": "40px",
+                        "xs": "8px",
+                        "sm": "16px",
+                        "lg": "32px",
+                        "margin-mobile": "20px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body-md text-on-surface pb-[90px]">
+<!-- Custom Search Header replacing standard TopAppBar -->
+<header class="w-full top-0 sticky z-40 bg-surface shadow-sm">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 w-full max-w-7xl mx-auto gap-4">
+<button class="text-on-surface-variant hover:bg-surface-container-low transition-colors active:scale-95 duration-200 transition-transform p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<div class="flex-1 bg-surface-white border border-outline-variant rounded-full flex items-center px-4 py-2 focus-within:border-primary-container focus-within:ring-2 focus-within:ring-primary-container/20 transition-all shadow-[0_2px_8px_0_rgba(0,0,0,0.04)]">
+<span class="material-symbols-outlined text-on-surface-variant mr-2" data-icon="search">search</span>
+<input class="bg-transparent border-none outline-none flex-1 text-body-lg font-body-lg text-on-surface placeholder:text-on-surface-variant w-full" placeholder="Cari lokasi..." type="text" value="Jakarta Selatan"/>
+<button class="text-on-surface-variant hover:text-primary transition-colors ml-2 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="close" style="font-size: 18px;">close</span>
+</button>
+</div>
+</div>
+<!-- Filter Chips -->
+<div class="w-full overflow-x-auto no-scrollbar border-t border-surface-container-high bg-surface">
+<div class="flex gap-2 px-margin-mobile md:px-margin-desktop py-3 w-full max-w-7xl mx-auto">
+<button class="flex items-center gap-1 bg-primary-container text-on-primary-container border border-primary-container rounded-full px-4 py-1.5 text-label-sm font-label-sm whitespace-nowrap shadow-sm">
+<span class="material-symbols-outlined" data-icon="tune" style="font-size: 16px;">tune</span>
+                    Filter
+                </button>
+<button class="bg-surface-white border border-outline-variant text-on-surface rounded-full px-4 py-1.5 text-label-sm font-label-sm whitespace-nowrap hover:bg-surface-container-low transition-colors">
+                    Harga
+                </button>
+<button class="bg-surface-white border border-outline-variant text-on-surface rounded-full px-4 py-1.5 text-label-sm font-label-sm whitespace-nowrap hover:bg-surface-container-low transition-colors">
+                    Lokasi
+                </button>
+<button class="bg-surface-white border border-outline-variant text-on-surface rounded-full px-4 py-1.5 text-label-sm font-label-sm whitespace-nowrap hover:bg-surface-container-low transition-colors">
+                    Rating
+                </button>
+<button class="bg-surface-white border border-outline-variant text-on-surface rounded-full px-4 py-1.5 text-label-sm font-label-sm whitespace-nowrap hover:bg-surface-container-low transition-colors">
+                    Fasilitas
+                </button>
+<button class="bg-surface-white border border-outline-variant text-on-surface rounded-full px-4 py-1.5 text-label-sm font-label-sm whitespace-nowrap hover:bg-surface-container-low transition-colors">
+                    Gender
+                </button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="w-full max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-md">
+<div class="flex justify-between items-end mb-sm">
+<h2 class="text-title-lg font-title-lg text-on-surface">142 Kost Ditemukan</h2>
+<span class="text-label-sm font-label-sm text-on-surface-variant flex items-center gap-1 cursor-pointer hover:text-primary transition-colors">
+                Urutkan <span class="material-symbols-outlined" data-icon="expand_more" style="font-size: 16px;">expand_more</span>
+</span>
+</div>
+<!-- Results Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md">
+<!-- Property Card 1 -->
+<article class="bg-surface-white rounded-[24px] shadow-[0_4px_20px_0_rgba(0,0,0,0.06)] hover:shadow-[0_8px_30px_0_rgba(0,0,0,0.1)] transition-shadow duration-300 overflow-hidden flex flex-col group cursor-pointer border border-surface-container-low">
+<div class="relative w-full h-[220px] overflow-hidden">
+<img alt="Modern minimalist bedroom" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A bright, modern minimalist bedroom interior featuring a comfortable bed with crisp white linens. Warm natural sunlight streams through a large window, illuminating soft gray accent walls and light wood flooring. The decor follows a premium light-mode aesthetic with clean lines, minimal clutter, and subtle orange accents in the form of a small desk lamp. The overall mood is serene, welcoming, and highly suitable for an upscale urban living space." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhLFr1usw2hzanbyBtLbRueEP9fAOVGyPduPmfObOc16h8IcmSZFMULxow5xZXigNpBOb7ec1Xf7239jC0z_VrIqHH0uKVkwIVL7uV-jDEKNKq9TOxBB37FKGHBoGu2N8-gp8wuQFCwNHxqhxF7xhrr43OwS3Dks9XaAMiP0DXGvAXkK9Pt4Wdx4r9PLG_dAK6XS1RmBpmiBEziHpy-eoLqeZVpGS75zswZFWo85rLjJ6fUO9LlhQe0P8JdWRpDpBO45zhL4eKakQ"/>
+<div class="absolute top-4 left-4 bg-tertiary-container text-on-tertiary-container text-label-sm font-label-sm px-3 py-1 rounded-full shadow-sm">
+                        Putri
+                    </div>
+<button class="absolute top-4 right-4 text-surface-white bg-deep-charcoal/30 backdrop-blur-sm p-2 rounded-full hover:bg-primary-container hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined" data-icon="favorite_border">favorite_border</span>
+</button>
+</div>
+<div class="p-sm flex flex-col gap-3">
+<div class="flex justify-between items-start gap-2">
+<h3 class="text-title-lg font-title-lg text-on-surface line-clamp-1">Kost Eksklusif Senopati</h3>
+<div class="flex items-center gap-1 bg-secondary-fixed text-on-secondary-fixed px-2 py-0.5 rounded-md text-label-sm font-label-sm shrink-0">
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+                            4.8
+                        </div>
+</div>
+<div class="text-body-md font-body-md text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-outline" data-icon="location_on" style="font-size: 16px;">location_on</span>
+                        Senopati, Jakarta Selatan
+                    </div>
+<div class="flex gap-4 my-1">
+<div class="flex items-center gap-1.5 text-on-surface-variant text-label-sm font-label-sm">
+<span class="material-symbols-outlined" data-icon="wifi" style="font-size: 18px;">wifi</span>
+                            WiFi
+                        </div>
+<div class="flex items-center gap-1.5 text-on-surface-variant text-label-sm font-label-sm">
+<span class="material-symbols-outlined" data-icon="ac_unit" style="font-size: 18px;">ac_unit</span>
+                            AC
+                        </div>
+<div class="flex items-center gap-1.5 text-on-surface-variant text-label-sm font-label-sm">
+<span class="material-symbols-outlined" data-icon="shower" style="font-size: 18px;">shower</span>
+                            K. Mandi Dalam
+                        </div>
+</div>
+<div class="mt-auto pt-2 border-t border-surface-container-high flex justify-between items-end">
+<div class="flex flex-col">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Mulai dari</span>
+<span class="text-headline-md font-headline-md text-primary font-bold">Rp 2.5 Jt <span class="text-body-md font-body-md text-on-surface-variant font-normal">/ bln</span></span>
+</div>
+</div>
+</div>
+</article>
+<!-- Property Card 2 -->
+<article class="bg-surface-white rounded-[24px] shadow-[0_4px_20px_0_rgba(0,0,0,0.06)] hover:shadow-[0_8px_30px_0_rgba(0,0,0,0.1)] transition-shadow duration-300 overflow-hidden flex flex-col group cursor-pointer border border-surface-container-low">
+<div class="relative w-full h-[220px] overflow-hidden">
+<img alt="Cozy brightly lit room" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A well-lit, contemporary compact studio room designed for urban living. The interior features a stylish, space-saving built-in wardrobe and a comfortable queen-sized bed. Soft, diffused lighting enhances the warm, light-mode palette of creamy whites, pale woods, and subtle earthy accents. The space feels extremely clean, highly functional, and premium, reflecting a modern minimalist aesthetic typical of high-end boarding houses." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgkaZz53fZ7mx-3SMT9A65dNzIgS6VjUCOsTeR6uwgLgjSNZWUwMI3ot76j08MwdAqTuMlI1QZGztxXPtf9SQ6cFXkr-4Pd5qzldtbkwwBH1jIBUGE15BMeI0s1lnOHMXYShmfAyCDAFMniYI8nKO0jqG3nwRCMsakc1_W7AqYJueSTUHTQGrlFDzCSYvqCytDi4d7bptNCwikSNtAw_Wa8h0wlSYYN__mgdS_6GWBAedBDoAC2xl1S5Nj5d4PNRh47-yg4kTCIPI"/>
+<div class="absolute top-4 left-4 bg-surface-variant text-on-surface-variant text-label-sm font-label-sm px-3 py-1 rounded-full shadow-sm border border-outline-variant">
+                        Campur
+                    </div>
+<button class="absolute top-4 right-4 text-surface-white bg-deep-charcoal/30 backdrop-blur-sm p-2 rounded-full hover:bg-primary-container hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined" data-icon="favorite_border">favorite_border</span>
+</button>
+</div>
+<div class="p-sm flex flex-col gap-3">
+<div class="flex justify-between items-start gap-2">
+<h3 class="text-title-lg font-title-lg text-on-surface line-clamp-1">Kemang Residence Premium</h3>
+<div class="flex items-center gap-1 bg-secondary-fixed text-on-secondary-fixed px-2 py-0.5 rounded-md text-label-sm font-label-sm shrink-0">
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+                            4.9
+                        </div>
+</div>
+<div class="text-body-md font-body-md text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-outline" data-icon="location_on" style="font-size: 16px;">location_on</span>
+                        Kemang, Jakarta Selatan
+                    </div>
+<div class="flex gap-4 my-1">
+<div class="flex items-center gap-1.5 text-on-surface-variant text-label-sm font-label-sm">
+<span class="material-symbols-outlined" data-icon="wifi" style="font-size: 18px;">wifi</span>
+                            WiFi
+                        </div>
+<div class="flex items-center gap-1.5 text-on-surface-variant text-label-sm font-label-sm">
+<span class="material-symbols-outlined" data-icon="ac_unit" style="font-size: 18px;">ac_unit</span>
+                            AC
+                        </div>
+<div class="flex items-center gap-1.5 text-on-surface-variant text-label-sm font-label-sm">
+<span class="material-symbols-outlined" data-icon="local_laundry_service" style="font-size: 18px;">local_laundry_service</span>
+                            Laundry
+                        </div>
+</div>
+<div class="mt-auto pt-2 border-t border-surface-container-high flex justify-between items-end">
+<div class="flex flex-col">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Mulai dari</span>
+<span class="text-headline-md font-headline-md text-primary font-bold">Rp 3.2 Jt <span class="text-body-md font-body-md text-on-surface-variant font-normal">/ bln</span></span>
+</div>
+</div>
+</div>
+</article>
+<!-- Property Card 3 -->
+<article class="bg-surface-white rounded-[24px] shadow-[0_4px_20px_0_rgba(0,0,0,0.06)] hover:shadow-[0_8px_30px_0_rgba(0,0,0,0.1)] transition-shadow duration-300 overflow-hidden flex flex-col group cursor-pointer border border-surface-container-low">
+<div class="relative w-full h-[220px] overflow-hidden">
+<img alt="Elegant interior with desk" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A sleek, highly organized modern living space featuring a dedicated workspace with a wooden desk and an ergonomic chair. The room is bathed in bright, diffused white light, emphasizing the premium light-mode aesthetic. The color palette revolves around crisp whites, deep blacks, and warm wooden tones, creating an atmosphere of focused tranquility. The design communicates high-quality, comfortable urban accommodation tailored for professionals." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8NqyhRnwTgqTvP1l01Z3ieIW57B9bFSF08Cuo8O67Zr8v-4z25aKK0CGomCXk3gVECwaqSs7v-7CKvIbIrg5gTu-kPppH0gp2pHO0YAGoYCeoIeBq5LuY68yB8aAJkb2bJJ0S8ObDuEA_TRh89Y7zg6n8brX3PA0zIh9Ta-Y_qTfij1wk2hLpW3FZX8zznQxA1LeInfUHBqfqvRdy0mnu_lLCiZeiLwrDBJnKjE3N4EvqZ9tZuoT6xMJW26hDNsnEE89jK_AInkY"/>
+<div class="absolute top-4 left-4 bg-tertiary-container text-on-tertiary-container text-label-sm font-label-sm px-3 py-1 rounded-full shadow-sm">
+                        Putra
+                    </div>
+<button class="absolute top-4 right-4 text-surface-white bg-deep-charcoal/30 backdrop-blur-sm p-2 rounded-full hover:bg-primary-container hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined" data-icon="favorite_border">favorite_border</span>
+</button>
+</div>
+<div class="p-sm flex flex-col gap-3">
+<div class="flex justify-between items-start gap-2">
+<h3 class="text-title-lg font-title-lg text-on-surface line-clamp-1">Tebet Executive Suites</h3>
+<div class="flex items-center gap-1 bg-secondary-fixed text-on-secondary-fixed px-2 py-0.5 rounded-md text-label-sm font-label-sm shrink-0">
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+                            4.6
+                        </div>
+</div>
+<div class="text-body-md font-body-md text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-outline" data-icon="location_on" style="font-size: 16px;">location_on</span>
+                        Tebet, Jakarta Selatan
+                    </div>
+<div class="flex gap-4 my-1">
+<div class="flex items-center gap-1.5 text-on-surface-variant text-label-sm font-label-sm">
+<span class="material-symbols-outlined" data-icon="wifi" style="font-size: 18px;">wifi</span>
+                            WiFi
+                        </div>
+<div class="flex items-center gap-1.5 text-on-surface-variant text-label-sm font-label-sm">
+<span class="material-symbols-outlined" data-icon="ac_unit" style="font-size: 18px;">ac_unit</span>
+                            AC
+                        </div>
+<div class="flex items-center gap-1.5 text-on-surface-variant text-label-sm font-label-sm">
+<span class="material-symbols-outlined" data-icon="fitness_center" style="font-size: 18px;">fitness_center</span>
+                            Gym
+                        </div>
+</div>
+<div class="mt-auto pt-2 border-t border-surface-container-high flex justify-between items-end">
+<div class="flex flex-col">
+<span class="text-label-sm font-label-sm text-on-surface-variant">Mulai dari</span>
+<span class="text-headline-md font-headline-md text-primary font-bold">Rp 1.8 Jt <span class="text-body-md font-body-md text-on-surface-variant font-normal">/ bln</span></span>
+</div>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- BottomNavBar JSON Component -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-[24px] bg-surface-white dark:bg-deep-charcoal shadow-[0_-4px_20px_0_rgba(0,0,0,0.06)] dark:shadow-none shadow-lg fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 md:hidden">
+<!-- Inactive: Home -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:opacity-80 transition-opacity active:scale-90 duration-200 transition-transform font-label-sm text-label-sm w-16 h-12">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span>Home</span>
+</button>
+<!-- Active: Search -->
+<button class="flex flex-col items-center justify-center text-primary dark:text-primary-container after:content-[''] after:w-1 after:h-1 after:bg-primary after:rounded-full after:mt-1 hover:opacity-80 transition-opacity active:scale-90 duration-200 transition-transform font-label-sm text-label-sm w-16 h-12">
+<span class="material-symbols-outlined mb-1" data-icon="search" data-weight="fill" style="font-variation-settings: 'FILL' 1;">search</span>
+<span>Search</span>
+</button>
+<!-- Inactive: Favorites -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:opacity-80 transition-opacity active:scale-90 duration-200 transition-transform font-label-sm text-label-sm w-16 h-12">
+<span class="material-symbols-outlined mb-1" data-icon="favorite">favorite</span>
+<span>Favorites</span>
+</button>
+<!-- Inactive: History -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:opacity-80 transition-opacity active:scale-90 duration-200 transition-transform font-label-sm text-label-sm w-16 h-12">
+<span class="material-symbols-outlined mb-1" data-icon="history">history</span>
+<span>History</span>
+</button>
+<!-- Inactive: Profile -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:opacity-80 transition-opacity active:scale-90 duration-200 transition-transform font-label-sm text-label-sm w-16 h-12">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span>Profile</span>
+</button>
+</nav>
+</body></html>

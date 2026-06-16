@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CariKos - Kost Favorit Saya</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-container": "#00b9e2",
+                        "on-secondary-fixed-variant": "#5b4300",
+                        "on-tertiary-fixed-variant": "#004e60",
+                        "tertiary-fixed": "#b7eaff",
+                        "inverse-surface": "#2f3131",
+                        "surface": "#f9f9f9",
+                        "on-background": "#1a1c1c",
+                        "secondary-fixed-dim": "#fabd00",
+                        "surface-container-low": "#f3f3f3",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed": "#331200",
+                        "background": "#f9f9f9",
+                        "surface-container-lowest": "#ffffff",
+                        "deep-charcoal": "#1A1A1A",
+                        "on-primary": "#ffffff",
+                        "surface-container-high": "#e8e8e8",
+                        "on-secondary-fixed": "#261a00",
+                        "on-primary-fixed-variant": "#763300",
+                        "inverse-primary": "#ffb68d",
+                        "error-container": "#ffdad6",
+                        "outline": "#897266",
+                        "on-tertiary-fixed": "#001f28",
+                        "on-tertiary-container": "#004556",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#ffdf9e",
+                        "on-surface": "#1a1c1c",
+                        "on-primary-container": "#6a2d00",
+                        "surface-variant": "#e2e2e2",
+                        "outline-variant": "#ddc1b3",
+                        "success-green": "#2D6A4F",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#f1f1f1",
+                        "primary-fixed-dim": "#ffb68d",
+                        "surface-container-highest": "#e2e2e2",
+                        "primary": "#9b4500",
+                        "primary-fixed": "#ffdbc9",
+                        "tertiary-fixed-dim": "#4cd6ff",
+                        "primary-container": "#ff8c42",
+                        "surface-dim": "#dadada",
+                        "on-secondary-container": "#6c5000",
+                        "error": "#ba1a1a",
+                        "error-red": "#D00000",
+                        "on-error-container": "#93000a",
+                        "on-surface-variant": "#564338",
+                        "tertiary": "#00677f",
+                        "surface-container": "#eeeeee",
+                        "secondary-container": "#fdc003",
+                        "surface-bright": "#f9f9f9",
+                        "surface-tint": "#9b4500",
+                        "surface-white": "#FFFFFF",
+                        "secondary": "#785900"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "48px",
+                        "md": "24px",
+                        "gutter": "16px",
+                        "base": "4px",
+                        "margin-desktop": "40px",
+                        "xs": "8px",
+                        "sm": "16px",
+                        "lg": "32px",
+                        "margin-mobile": "20px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Inter", "sans-serif"],
+                        "title-lg": ["Inter", "sans-serif"],
+                        "headline-lg": ["Inter", "sans-serif"],
+                        "label-lg": ["Inter", "sans-serif"],
+                        "headline-md": ["Inter", "sans-serif"],
+                        "body-lg": ["Inter", "sans-serif"],
+                        "display-lg": ["Inter", "sans-serif"],
+                        "body-md": ["Inter", "sans-serif"],
+                        "label-sm": ["Inter", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: theme('colors.background');
+            -webkit-font-smoothing: antialiased;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col">
+<!-- Shared Component: TopAppBar -->
+<header class="w-full top-0 sticky bg-surface shadow-sm z-40">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 w-full max-w-7xl mx-auto">
+<!-- Leading: Avatar -->
+<button aria-label="Profile" class="w-10 h-10 rounded-full overflow-hidden border-2 border-surface-container-high hover:border-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="A close-up portrait of a young professional in a brightly lit, modern environment, suitable for a clean, minimalist UI avatar." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaxjAWcuv4sES_CI5cd4J4W1QtvU_Vr5f3w4nnTipwJAyjKjt1Sx7yLWTnvtiHHcWS27ojCwwUmBzmtodUrnA0c9HIRP2BbRnZPrTCSdNSDvXE-OV_aZhGvZ0Ry4eb-S6pIcfMMJ862OHfLcSKbhb_E9esikxiRHliJoFs6Xi0jt97Gcfv5LPJD7j1XY2xmOitfX8RYhJ03WRcbX5ag9juKJFasic0E_HaQf3Bm59P-NOltBdK29JhAl5qhewVqE3gzxUkIZg076E"/>
+</button>
+<!-- Headline: Brand -->
+<h1 class="font-headline-md text-headline-md font-bold text-primary">
+                CariKos
+            </h1>
+<!-- Trailing: Icon -->
+<button aria-label="Notifications" class="w-10 h-10 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-primary active:scale-95 duration-200 transition-all focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="flex-grow w-full max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop pt-md pb-[100px] md:pb-xl">
+<!-- Page Header -->
+<div class="mb-lg">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+                Kost Favorit Saya
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-xs">
+                Kumpulan hunian pilihan yang telah Anda simpan.
+            </p>
+</div>
+<!-- Grid Layout for Property Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-xl">
+<!-- Card 1 -->
+<article class="group rounded-xl overflow-hidden bg-surface-container-lowest shadow-sm hover:shadow-[0_8px_30px_rgba(0,0,0,0.1)] transition-shadow duration-300 flex flex-col relative cursor-pointer">
+<!-- Image Container -->
+<div class="relative w-full h-64 md:h-80 overflow-hidden">
+<img alt="Modern minimalist studio apartment interior" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A bright, modern minimalist studio apartment featuring light wood flooring, pristine white walls, and a large window letting in soft natural daylight. The styling is premium, clean, and inviting, reflecting a high-quality urban living space with a warm, efficient aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOW5Y4Gu6Us19A5IILms9z6YZBk1WLRk-5WMZwORPuc1w3minN5VogO5wLuwdVKNEJW3rm0z1Er-EtOIVulN7HkDnq82zqhKTqtSApY2KaFB7VfXDNbarBtEuzEL8d8avqN4o7cyyduOAv1UquZRwPSMlkldH7oZ9of7iKopMy5Fc0TZa3enE12ZsYxqXwQIX9Wq2nZcGPI93KLDx0Xsu7OBvJezosOUeh9SNkYRsXg9Jur4PHUvXMm83qyKdMgP02ySB3VgNDRp0"/>
+<!-- Rating Badge Overlay -->
+<div class="absolute top-4 left-4 bg-surface-white/95 backdrop-blur-md px-sm py-xs rounded-full flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined icon-fill text-secondary-fixed-dim text-[16px]" data-icon="star">star</span>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">4.9</span>
+</div>
+<!-- Favorite Icon Overlay -->
+<button aria-label="Remove from favorites" class="absolute top-4 right-4 w-10 h-10 bg-surface-white rounded-full flex items-center justify-center shadow-sm hover:bg-surface-container-low transition-colors z-10">
+<span class="material-symbols-outlined icon-fill text-error-red" data-icon="favorite">favorite</span>
+</button>
+<!-- Price Tag Overlay -->
+<div class="absolute bottom-4 left-4 bg-surface-white/95 backdrop-blur-md px-md py-xs rounded-lg shadow-sm">
+<span class="font-title-lg text-title-lg text-primary font-bold">Rp 3.5 Jt<span class="font-body-md text-body-md text-on-surface-variant font-normal">/bln</span></span>
+</div>
+</div>
+<!-- Content Area -->
+<div class="p-md flex flex-col flex-grow">
+<h3 class="font-title-lg text-title-lg text-on-surface mb-1 truncate group-hover:text-primary transition-colors">
+                        Kost Exclusive Senopati Suites
+                    </h3>
+<div class="flex items-center gap-xs mb-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]" data-icon="location_on">location_on</span>
+<span class="font-body-md text-body-md truncate">Kebayoran Baru, Jakarta Selatan</span>
+</div>
+<!-- Amenities Chips -->
+<div class="flex flex-wrap gap-2 mt-auto pt-sm border-t border-surface-variant">
+<span class="px-3 py-1 border border-outline-variant rounded-full font-label-sm text-label-sm text-on-surface-variant bg-surface-container-lowest">AC</span>
+<span class="px-3 py-1 border border-outline-variant rounded-full font-label-sm text-label-sm text-on-surface-variant bg-surface-container-lowest">WiFi</span>
+<span class="px-3 py-1 border border-outline-variant rounded-full font-label-sm text-label-sm text-on-surface-variant bg-surface-container-lowest">K. Mandi Dalam</span>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="group rounded-xl overflow-hidden bg-surface-container-lowest shadow-sm hover:shadow-[0_8px_30px_rgba(0,0,0,0.1)] transition-shadow duration-300 flex flex-col relative cursor-pointer">
+<!-- Image Container -->
+<div class="relative w-full h-64 md:h-80 overflow-hidden">
+<img alt="Cozy premium bedroom with warm lighting" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A cozy, premium bedroom in an urban apartment, featuring a plush bed with crisp white linens, subtle warm accent lighting, and a neutral color palette. The room conveys a sense of quiet luxury and comfort, perfectly aligned with a high-end marketplace aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoxxsL0HZhyQgNptX-HTy4j7KNoHSehyo-oZau21seM-MK5lJ9UH34VmgI8OtITO_HRPj4119avD-ROAjKekF4jT1sOTQpqSSBWLhz8OiZMF-tsx1MpD_hM8ZGc5o8IY9KASWmP2vfRLty7dwTsDNgIYejygpv4IKIuGyN-fgwbeMmd6Zc5gWgcGYrMFXp6_r-dhHC0HBQ18VCnLqE1SWrDMf7yguolUDrCUI8EvJ6_pbjDo6EQEbO2zqWpZLjh0S6tjOsazCXsqQ"/>
+<!-- Rating Badge Overlay -->
+<div class="absolute top-4 left-4 bg-surface-white/95 backdrop-blur-md px-sm py-xs rounded-full flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined icon-fill text-secondary-fixed-dim text-[16px]" data-icon="star">star</span>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">4.8</span>
+</div>
+<!-- Favorite Icon Overlay -->
+<button aria-label="Remove from favorites" class="absolute top-4 right-4 w-10 h-10 bg-surface-white rounded-full flex items-center justify-center shadow-sm hover:bg-surface-container-low transition-colors z-10">
+<span class="material-symbols-outlined icon-fill text-error-red" data-icon="favorite">favorite</span>
+</button>
+<!-- Price Tag Overlay -->
+<div class="absolute bottom-4 left-4 bg-surface-white/95 backdrop-blur-md px-md py-xs rounded-lg shadow-sm">
+<span class="font-title-lg text-title-lg text-primary font-bold">Rp 2.8 Jt<span class="font-body-md text-body-md text-on-surface-variant font-normal">/bln</span></span>
+</div>
+</div>
+<!-- Content Area -->
+<div class="p-md flex flex-col flex-grow">
+<h3 class="font-title-lg text-title-lg text-on-surface mb-1 truncate group-hover:text-primary transition-colors">
+                        Casa Vanda Kemang
+                    </h3>
+<div class="flex items-center gap-xs mb-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]" data-icon="location_on">location_on</span>
+<span class="font-body-md text-body-md truncate">Kemang, Jakarta Selatan</span>
+</div>
+<!-- Amenities Chips -->
+<div class="flex flex-wrap gap-2 mt-auto pt-sm border-t border-surface-variant">
+<span class="px-3 py-1 border border-outline-variant rounded-full font-label-sm text-label-sm text-on-surface-variant bg-surface-container-lowest">AC</span>
+<span class="px-3 py-1 border border-outline-variant rounded-full font-label-sm text-label-sm text-on-surface-variant bg-surface-container-lowest">Kolam Renang</span>
+<span class="px-3 py-1 border border-outline-variant rounded-full font-label-sm text-label-sm text-on-surface-variant bg-surface-container-lowest">Parkir Mobil</span>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- Shared Component: BottomNavBar (Hidden on Desktop) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 bg-surface-white shadow-[0_-4px_20px_0_rgba(0,0,0,0.06)] rounded-t-[24px]">
+<div class="flex justify-around items-center px-4 pb-4 pt-2">
+<!-- Item 1: Home (Inactive) -->
+<button aria-label="Home" class="flex flex-col items-center justify-center text-on-surface-variant hover:opacity-80 transition-opacity active:scale-90 duration-200">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</button>
+<!-- Item 2: Search (Inactive) -->
+<button aria-label="Search" class="flex flex-col items-center justify-center text-on-surface-variant hover:opacity-80 transition-opacity active:scale-90 duration-200">
+<span class="material-symbols-outlined mb-1" data-icon="search">search</span>
+<span class="font-label-sm text-label-sm">Search</span>
+</button>
+<!-- Item 3: Favorites (ACTIVE) -->
+<button aria-label="Favorites" class="flex flex-col items-center justify-center text-primary after:content-[''] after:w-1 after:h-1 after:bg-primary after:rounded-full after:mt-1 hover:opacity-80 transition-opacity active:scale-90 duration-200">
+<span class="material-symbols-outlined mb-1 icon-fill" data-icon="favorite">favorite</span>
+<span class="font-label-sm text-label-sm font-semibold">Favorites</span>
+</button>
+<!-- Item 4: History (Inactive) -->
+<button aria-label="History" class="flex flex-col items-center justify-center text-on-surface-variant hover:opacity-80 transition-opacity active:scale-90 duration-200">
+<span class="material-symbols-outlined mb-1" data-icon="history">history</span>
+<span class="font-label-sm text-label-sm">History</span>
+</button>
+<!-- Item 5: Profile (Inactive) -->
+<button aria-label="Profile" class="flex flex-col items-center justify-center text-on-surface-variant hover:opacity-80 transition-opacity active:scale-90 duration-200">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span class="font-label-sm text-label-sm">Profile</span>
+</button>
+</div>
+</nav>
+</body></html>

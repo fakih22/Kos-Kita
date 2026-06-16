@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CariKos - Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-container": "#00b9e2",
+                      "on-secondary-fixed-variant": "#5b4300",
+                      "on-tertiary-fixed-variant": "#004e60",
+                      "tertiary-fixed": "#b7eaff",
+                      "inverse-surface": "#2f3131",
+                      "surface": "#f9f9f9",
+                      "on-background": "#1a1c1c",
+                      "secondary-fixed-dim": "#fabd00",
+                      "surface-container-low": "#f3f3f3",
+                      "on-secondary": "#ffffff",
+                      "on-primary-fixed": "#331200",
+                      "background": "#f9f9f9",
+                      "surface-container-lowest": "#ffffff",
+                      "deep-charcoal": "#1A1A1A",
+                      "on-primary": "#ffffff",
+                      "surface-container-high": "#e8e8e8",
+                      "on-secondary-fixed": "#261a00",
+                      "on-primary-fixed-variant": "#763300",
+                      "inverse-primary": "#ffb68d",
+                      "error-container": "#ffdad6",
+                      "outline": "#897266",
+                      "on-tertiary-fixed": "#001f28",
+                      "on-tertiary-container": "#004556",
+                      "on-tertiary": "#ffffff",
+                      "secondary-fixed": "#ffdf9e",
+                      "on-surface": "#1a1c1c",
+                      "on-primary-container": "#6a2d00",
+                      "surface-variant": "#e2e2e2",
+                      "outline-variant": "#ddc1b3",
+                      "success-green": "#2D6A4F",
+                      "on-error": "#ffffff",
+                      "inverse-on-surface": "#f1f1f1",
+                      "primary-fixed-dim": "#ffb68d",
+                      "surface-container-highest": "#e2e2e2",
+                      "primary": "#9b4500",
+                      "primary-fixed": "#ffdbc9",
+                      "tertiary-fixed-dim": "#4cd6ff",
+                      "primary-container": "#ff8c42",
+                      "surface-dim": "#dadada",
+                      "on-secondary-container": "#6c5000",
+                      "error": "#ba1a1a",
+                      "error-red": "#D00000",
+                      "on-error-container": "#93000a",
+                      "on-surface-variant": "#564338",
+                      "tertiary": "#00677f",
+                      "surface-container": "#eeeeee",
+                      "secondary-container": "#fdc003",
+                      "surface-bright": "#f9f9f9",
+                      "surface-tint": "#9b4500",
+                      "surface-white": "#FFFFFF",
+                      "secondary": "#785900"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px",
+                      "2xl": "1.5rem"
+              },
+              "spacing": {
+                      "xl": "48px",
+                      "md": "24px",
+                      "gutter": "16px",
+                      "base": "4px",
+                      "margin-desktop": "40px",
+                      "xs": "8px",
+                      "sm": "16px",
+                      "lg": "32px",
+                      "margin-mobile": "20px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": ["Inter"],
+                      "title-lg": ["Inter"],
+                      "headline-lg": ["Inter"],
+                      "label-lg": ["Inter"],
+                      "headline-md": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "display-lg": ["Inter"],
+                      "body-md": ["Inter"],
+                      "label-sm": ["Inter"]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                      "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                      "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                      "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600" }],
+                      "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                      "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                      "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                      "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                      "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-[100px] md:pb-0">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-surface shadow-sm z-40">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 w-full max-w-7xl mx-auto">
+<div class="w-10 h-10 rounded-full overflow-hidden flex-shrink-0 bg-surface-container">
+<img alt="User Profile Thumbnail" class="w-full h-full object-cover" data-alt="A small circular thumbnail image of a smiling young woman with dark hair, used as a user avatar in the top navigation bar of a modern app. The lighting is soft and neutral." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdX-TbatPQSs2ydRYGj8OaQXt7yKWCYSbtRrZcRsXdK7UcHjfco22W-3Xh_t3rbXuXIm2ls4jeabmjtvwPak80orL_4M8ioevZZJ1bBU2ICrG-lX4aq5uGPmqE8SAthjv59hXH9lzTmD3zQ2E4uyHQAYMm9q2UZGTUFE4Ky9BNObeYTdHcBEf-B6tvrnq6wkIbUPM1Mt4j36PDIjvxVhusu1iGNnwQZMXrZq13eFDJRZd6vqovGOI_hvntlGxLLdMHe3nn26_xYMM"/>
+</div>
+<div class="font-headline-md text-headline-md font-bold text-primary">CariKos</div>
+<button class="text-on-surface-variant hover:bg-surface-container-low transition-colors active:scale-95 duration-200 transition-transform p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</header>
+<main class="w-full max-w-3xl mx-auto md:mt-md">
+<!-- Profile Header Section -->
+<section class="flex flex-col items-center px-margin-mobile pt-lg pb-md">
+<div class="relative w-[120px] h-[120px] rounded-full shadow-lg border-4 border-surface-white bg-surface-container">
+<img alt="Large User Profile Picture" class="w-full h-full object-cover rounded-full" data-alt="A large, clear portrait photograph of a young woman smiling warmly, wearing a light-colored top. The background is a smoothly blurred, bright modern interior setting. The lighting is flattering and high-key, suitable for a premium marketplace profile picture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwEA7HjzlWBk0Aemg5pHZ3lIMhHu_J_MMzzfDq06WmZfOR0w2A8mx1oT1kVAOH2_J0jOD7osVSuwcp73PIEWuf41bQtmOHBIWzkHe78Rl_Fk8cwwBfVfl5nN5TGfuwH-7F6PFyg7ZaYKJtgQe8AP62dVi8sD3D67EbuMHXMesc4GegZ6ocDmXOTeAJRjdfoqt72AD5NI1d4VZH77LBqmN2pGBtVjcqQ59OY0CwJPmis8cEhXAfI9z8kSosQudIRQX1beKxN4YJmh4"/>
+<button class="absolute bottom-0 right-0 w-10 h-10 bg-primary text-on-primary rounded-full shadow-md border-2 border-surface-white flex items-center justify-center hover:bg-primary/90 transition-colors active:scale-95">
+<span class="material-symbols-outlined" style="font-size: 20px;">edit</span>
+</button>
+</div>
+<h1 class="font-headline-md text-headline-md mt-sm text-on-surface">Amanda Pratama</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">amanda.p@example.com</p>
+</section>
+<!-- Settings List Section -->
+<section class="px-margin-mobile pb-xl">
+<div class="bg-surface-white rounded-[24px] shadow-[0_4px_20px_0_rgba(0,0,0,0.06)] overflow-hidden border border-surface-variant/30 flex flex-col">
+<!-- Favorites -->
+<button class="w-full flex items-center justify-between p-sm md:p-md hover:bg-surface-container-low transition-colors active:bg-surface-container group">
+<div class="flex items-center gap-sm md:gap-md">
+<div class="w-12 h-12 rounded-full bg-error-container/20 flex items-center justify-center text-error">
+<span class="material-symbols-outlined">favorite</span>
+</div>
+<span class="font-title-lg text-title-lg text-on-surface group-hover:text-primary transition-colors">Favorites</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</button>
+<div class="h-[1px] bg-surface-container mx-sm md:mx-md"></div>
+<!-- Payment Methods -->
+<button class="w-full flex items-center justify-between p-sm md:p-md hover:bg-surface-container-low transition-colors active:bg-surface-container group">
+<div class="flex items-center gap-sm md:gap-md">
+<div class="w-12 h-12 rounded-full bg-secondary-container/20 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<span class="font-title-lg text-title-lg text-on-surface group-hover:text-primary transition-colors">Payment Methods</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</button>
+<div class="h-[1px] bg-surface-container mx-sm md:mx-md"></div>
+<!-- Change Password -->
+<button class="w-full flex items-center justify-between p-sm md:p-md hover:bg-surface-container-low transition-colors active:bg-surface-container group">
+<div class="flex items-center gap-sm md:gap-md">
+<div class="w-12 h-12 rounded-full bg-tertiary-container/20 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined">lock</span>
+</div>
+<span class="font-title-lg text-title-lg text-on-surface group-hover:text-primary transition-colors">Change Password</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</button>
+<div class="h-[1px] bg-surface-container mx-sm md:mx-md"></div>
+<!-- Help & Support -->
+<button class="w-full flex items-center justify-between p-sm md:p-md hover:bg-surface-container-low transition-colors active:bg-surface-container group">
+<div class="flex items-center gap-sm md:gap-md">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined">help</span>
+</div>
+<span class="font-title-lg text-title-lg text-on-surface group-hover:text-primary transition-colors">Help &amp; Support</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</button>
+<div class="h-[1px] bg-surface-container mx-sm md:mx-md"></div>
+<!-- About CariKos -->
+<button class="w-full flex items-center justify-between p-sm md:p-md hover:bg-surface-container-low transition-colors active:bg-surface-container group">
+<div class="flex items-center gap-sm md:gap-md">
+<div class="w-12 h-12 rounded-full bg-primary-container/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">info</span>
+</div>
+<span class="font-title-lg text-title-lg text-on-surface group-hover:text-primary transition-colors">About CariKos</span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</button>
+</div>
+<!-- Logout Section separate for emphasis -->
+<div class="mt-md bg-surface-white rounded-[24px] shadow-[0_4px_20px_0_rgba(0,0,0,0.06)] overflow-hidden border border-surface-variant/30">
+<button class="w-full flex items-center justify-center p-md hover:bg-error-container/10 transition-colors active:bg-error-container/20">
+<div class="flex items-center gap-xs text-error-red">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-title-lg text-title-lg">Logout</span>
+</div>
+</button>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only based on intent, but visible here as requested) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 bg-surface-white shadow-[0_-4px_20px_0_rgba(0,0,0,0.06)] rounded-t-[24px] md:hidden">
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:opacity-80 transition-opacity active:scale-90 duration-200 transition-transform w-16 group">
+<span class="material-symbols-outlined mb-1 group-hover:text-primary transition-colors">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:opacity-80 transition-opacity active:scale-90 duration-200 transition-transform w-16 group">
+<span class="material-symbols-outlined mb-1 group-hover:text-primary transition-colors">search</span>
+<span class="font-label-sm text-label-sm">Search</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:opacity-80 transition-opacity active:scale-90 duration-200 transition-transform w-16 group">
+<span class="material-symbols-outlined mb-1 group-hover:text-primary transition-colors">favorite</span>
+<span class="font-label-sm text-label-sm">Favorites</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:opacity-80 transition-opacity active:scale-90 duration-200 transition-transform w-16 group">
+<span class="material-symbols-outlined mb-1 group-hover:text-primary transition-colors">history</span>
+<span class="font-label-sm text-label-sm">History</span>
+</button>
+<!-- Active Tab: Profile -->
+<button class="flex flex-col items-center justify-center text-primary after:content-[''] after:w-1.5 after:h-1.5 after:bg-primary after:rounded-full after:mt-1 hover:opacity-80 transition-opacity active:scale-90 duration-200 transition-transform w-16">
+<span class="material-symbols-outlined mb-1 text-primary" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-sm text-label-sm font-bold">Profile</span>
+</button>
+</nav>
+</body></html>

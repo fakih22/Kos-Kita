@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CariKos - Register</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-container": "#00b9e2",
+                        "on-secondary-fixed-variant": "#5b4300",
+                        "on-tertiary-fixed-variant": "#004e60",
+                        "tertiary-fixed": "#b7eaff",
+                        "inverse-surface": "#2f3131",
+                        "surface": "#f9f9f9",
+                        "on-background": "#1a1c1c",
+                        "secondary-fixed-dim": "#fabd00",
+                        "surface-container-low": "#f3f3f3",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed": "#331200",
+                        "background": "#f9f9f9",
+                        "surface-container-lowest": "#ffffff",
+                        "deep-charcoal": "#1A1A1A",
+                        "on-primary": "#ffffff",
+                        "surface-container-high": "#e8e8e8",
+                        "on-secondary-fixed": "#261a00",
+                        "on-primary-fixed-variant": "#763300",
+                        "inverse-primary": "#ffb68d",
+                        "error-container": "#ffdad6",
+                        "outline": "#897266",
+                        "on-tertiary-fixed": "#001f28",
+                        "on-tertiary-container": "#004556",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#ffdf9e",
+                        "on-surface": "#1a1c1c",
+                        "on-primary-container": "#6a2d00",
+                        "surface-variant": "#e2e2e2",
+                        "outline-variant": "#ddc1b3",
+                        "success-green": "#2D6A4F",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#f1f1f1",
+                        "primary-fixed-dim": "#ffb68d",
+                        "surface-container-highest": "#e2e2e2",
+                        "primary": "#9b4500",
+                        "primary-fixed": "#ffdbc9",
+                        "tertiary-fixed-dim": "#4cd6ff",
+                        "primary-container": "#ff8c42",
+                        "surface-dim": "#dadada",
+                        "on-secondary-container": "#6c5000",
+                        "error": "#ba1a1a",
+                        "error-red": "#D00000",
+                        "on-error-container": "#93000a",
+                        "on-surface-variant": "#564338",
+                        "tertiary": "#00677f",
+                        "surface-container": "#eeeeee",
+                        "secondary-container": "#fdc003",
+                        "surface-bright": "#f9f9f9",
+                        "surface-tint": "#9b4500",
+                        "surface-white": "#FFFFFF",
+                        "secondary": "#785900"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "48px",
+                        "md": "24px",
+                        "gutter": "16px",
+                        "base": "4px",
+                        "margin-desktop": "40px",
+                        "xs": "8px",
+                        "sm": "16px",
+                        "lg": "32px",
+                        "margin-mobile": "20px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "label-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .gradient-primary {
+            background: linear-gradient(135deg, #FF8C42 0%, #FFC107 100%);
+        }
+        .soft-shadow {
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+        }
+        .soft-shadow-hover:hover {
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-surface min-h-screen font-body-md text-on-surface antialiased flex items-center justify-center p-4">
+<!-- Background Pattern/Decorative Element -->
+<div class="fixed inset-0 z-0 pointer-events-none opacity-30 overflow-hidden">
+<div class="absolute top-[-10%] right-[-5%] w-[40vw] h-[40vw] rounded-full bg-primary-container blur-[100px] opacity-20"></div>
+<div class="absolute bottom-[-10%] left-[-5%] w-[30vw] h-[30vw] rounded-full bg-secondary-container blur-[100px] opacity-20"></div>
+</div>
+<!-- Main Registration Container -->
+<main class="w-full max-w-md z-10">
+<div class="glass-panel rounded-[24px] p-margin-mobile md:p-lg soft-shadow border border-surface-variant/50 relative overflow-hidden">
+<!-- Subtle top accent line -->
+<div class="absolute top-0 left-0 w-full h-1 gradient-primary"></div>
+<!-- Header Section -->
+<div class="flex flex-col items-center mb-lg">
+<img alt="CariKos Logo" class="w-20 h-20 rounded-xl mb-4 object-contain shadow-sm border border-surface-variant/30" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApXB9iEa-w4230g_rSX7LnpHgAbCZYwrG1qWElfz1F8gLuGATFbGjm68Js6A9yb0ytMMfQx85vH7yb1EzZL-vmTxqk-zqZGcBPKW22zYHUij37bEoHJ1dp68VIlqPeM9BCiXyXx6cmHzQ_koLCvteln1zX9PO-gR-tkwK00QLFXQ5YxnF8muKy87cxL9kLlYWTR0g_BXbyEvmXxMPt4f9Aq12_doNdzDhqVU7X1B6cgfk2JiNIVM3LDj1NPxHArhjS_cQ5Jvsq5vI"/>
+<h1 class="font-headline-md text-headline-md text-on-surface text-center">Buat Akun Baru</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 text-center">Bergabunglah dan temukan kos idamanmu hari ini.</p>
+</div>
+<!-- Registration Form -->
+<form action="#" class="flex flex-col gap-sm" method="POST">
+<!-- Nama Lengkap -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant ml-1" for="fullName">Nama Lengkap</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 transform -translate-y-1/2 text-outline w-5 h-5 flex items-center justify-center text-[20px]">person</span>
+<input class="w-full bg-surface-white border border-surface-variant rounded-xl py-3 pl-12 pr-4 font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 transition-all soft-shadow" id="fullName" name="fullName" placeholder="Masukkan nama lengkap" type="text"/>
+</div>
+</div>
+<!-- Email -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant ml-1" for="email">Email</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 transform -translate-y-1/2 text-outline w-5 h-5 flex items-center justify-center text-[20px]">mail</span>
+<input class="w-full bg-surface-white border border-surface-variant rounded-xl py-3 pl-12 pr-4 font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 transition-all soft-shadow" id="email" name="email" placeholder="contoh@email.com" type="email"/>
+</div>
+</div>
+<!-- Nomor HP -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant ml-1" for="phone">Nomor HP</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 transform -translate-y-1/2 text-outline w-5 h-5 flex items-center justify-center text-[20px]">phone_iphone</span>
+<input class="w-full bg-surface-white border border-surface-variant rounded-xl py-3 pl-12 pr-4 font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 transition-all soft-shadow" id="phone" name="phone" placeholder="081234567890" type="tel"/>
+</div>
+</div>
+<!-- Password -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant ml-1" for="password">Password</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 transform -translate-y-1/2 text-outline w-5 h-5 flex items-center justify-center text-[20px]">lock</span>
+<input class="w-full bg-surface-white border border-surface-variant rounded-xl py-3 pl-12 pr-12 font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 transition-all soft-shadow" id="password" name="password" placeholder="Minimal 8 karakter" type="password"/>
+<button class="absolute right-4 top-1/2 transform -translate-y-1/2 text-outline hover:text-on-surface transition-colors focus:outline-none" type="button">
+<span class="material-symbols-outlined text-[20px]">visibility_off</span>
+</button>
+</div>
+</div>
+<!-- Konfirmasi Password -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant ml-1" for="confirmPassword">Konfirmasi Password</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 transform -translate-y-1/2 text-outline w-5 h-5 flex items-center justify-center text-[20px]">lock_reset</span>
+<input class="w-full bg-surface-white border border-surface-variant rounded-xl py-3 pl-12 pr-12 font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 transition-all soft-shadow" id="confirmPassword" name="confirmPassword" placeholder="Ulangi password" type="password"/>
+</div>
+</div>
+<!-- Terms and Conditions Checkbox -->
+<div class="flex items-start mt-2 gap-2">
+<div class="flex items-center h-5">
+<input class="w-4 h-4 rounded border-outline-variant text-primary-container focus:ring-primary-container focus:ring-2 bg-surface-white cursor-pointer mt-0.5" id="terms" type="checkbox"/>
+</div>
+<label class="font-body-md text-body-md text-on-surface-variant text-sm cursor-pointer" for="terms">
+                        Saya menyetujui <a class="text-primary hover:underline font-medium" href="#">Syarat &amp; Ketentuan</a> serta <a class="text-primary hover:underline font-medium" href="#">Kebijakan Privasi</a> CariKos.
+                    </label>
+</div>
+<!-- Submit Button -->
+<button class="mt-md w-full gradient-primary text-on-primary font-label-lg text-label-lg py-4 rounded-xl soft-shadow-hover hover:opacity-90 active:scale-[0.98] transition-all duration-200 flex items-center justify-center gap-2" type="submit">
+                    Daftar Sekarang
+                    <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</form>
+<!-- Footer Link -->
+<div class="mt-lg text-center">
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Sudah punya akun? 
+                    <a class="text-primary font-label-lg text-label-lg hover:underline transition-all" href="#">Login di sini</a>
+</p>
+</div>
+<!-- Third Party Login Divider -->
+<div class="mt-lg flex items-center gap-4">
+<div class="h-[1px] flex-1 bg-surface-variant"></div>
+<span class="font-label-sm text-label-sm text-outline px-2">Atau daftar dengan</span>
+<div class="h-[1px] flex-1 bg-surface-variant"></div>
+</div>
+<!-- Third Party Buttons -->
+<div class="mt-sm flex gap-sm">
+<button class="flex-1 bg-surface-white border border-surface-variant rounded-xl py-3 flex items-center justify-center gap-2 hover:bg-surface-container-low transition-colors soft-shadow font-label-lg text-label-lg text-on-surface" type="button">
+<svg class="w-5 h-5" fill="none" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"></path>
+</svg>
+                    Google
+                </button>
+</div>
+</div>
+</main>
+<script>
+        // Simple script to toggle password visibility
+        document.querySelectorAll('button[type="button"]').forEach(btn => {
+            const icon = btn.querySelector('.material-symbols-outlined');
+            if(icon && (icon.textContent === 'visibility_off' || icon.textContent === 'visibility')) {
+                btn.addEventListener('click', function() {
+                    const input = this.previousElementSibling;
+                    if (input.type === 'password') {
+                        input.type = 'text';
+                        icon.textContent = 'visibility';
+                    } else {
+                        input.type = 'password';
+                        icon.textContent = 'visibility_off';
+                    }
+                });
+            }
+        });
+    </script>
+</body></html>
